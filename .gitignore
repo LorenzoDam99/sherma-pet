@@ -1,0 +1,4 @@
+assets/frames/
+__pycache__/
+*.pyc
+.claude/
